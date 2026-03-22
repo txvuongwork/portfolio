@@ -1,0 +1,6 @@
+export const ABOUT: string[] = [
+  "I'm a frontend developer who thrives on turning designs into polished, responsive web experiences. My core toolkit revolves around ReactJS, TypeScript, and TailwindCSS, and I care deeply about writing clean, reusable component architecture that scales well as products grow.",
+  "For the past 2+ years, I've been working at SparkMinds — a startup environment in Ho Chi Minh City where I've had the chance to ship real features across multiple products. From building event management interfaces for Convilu to developing token locking flows and tier progression UIs for a Loyalty Program platform, I've learned to move fast while keeping code quality and user experience front and center.",
+  "I graduated with a degree in Software Engineering from UIT (University of Information Technology), which gave me solid foundations — but most of what shapes how I build today comes from hands-on problem-solving in fast-paced, agile teams. I enjoy diving into the details: getting spacing right, making interactions feel smooth, and ensuring things work well across every screen size.",
+  "When I'm not coding, I'm usually exploring new frontend techniques, experimenting with CSS animations, or looking for ways to level up my craft.",
+];
